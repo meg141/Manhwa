@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+     background-color: peachpuff;
+}
+
+header {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-family: "Lobster", cursive;
+}
+
+.logo {
+    width: 250px;
+    height: 200px;
+}
+
+#nave {
+    margin: auto;
+}
+
+/* ------------------ MENÚ PRINCIPAL ------------------ */
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    float: left;
+    position: relative;
+}
+
+ul li a {
+    text-decoration: none;
+    color: beige;
+    padding: 12px 18px;
+    display: block;
+    background-color: black;
+    white-space: nowrap;  /* Evita que el texto se rompa */
+}
+
+ul li a:hover {
+    background-color: rgb(199, 76, 178);
+}
+
+/* ------------------ SUBMENÚS ------------------ */
+
+ul li ul {
+    display: none;
+    position: absolute;
+    top: 100%;         
+    left: 0;
+    min-width: 210px;   
+    background-color: black;
+    border: 1px solid rgb(80, 80, 80);
+}
+
+ul li:hover > ul {
+    display: block;
+}
+
+/* ------------------ SUBMENÚS DE TERCER NIVEL ------------------ */
+
+ul li ul li {
+    float: none;
+    position: relative;
+}
+
+ul li ul li ul {
+    top: 0;
+    left: 100%;      
+    min-width: 200px;  
+    border: 1px solid rgb(80, 80, 80);
+}
+.b{
+    display: flex;
+    height: 100vh;
+    background-image: url(p1.avif);
+   background-size: cover; /*se ajusta el tamaño de la imagen*/
+    align-items: center;
+    justify-content: center;
+   
+}
+.de{
+     text-align: center;
+    padding: 30px;
+    border: 3px solid ;
+    color:black;
+    backdrop-filter: blur(10px);
+}
+.intro{
+    background-color: peachpuff;
+    text-align: center;
+}
+.intro h1{
+         font-family: "Lobster", cursive;
+}
+.intro h3{
+    font-style: italic;
+}
+ h1{
+    text-align: center;
+}
+
+
+
+
